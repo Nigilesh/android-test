@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  android:title="Settings">
+
+  <!--  <PreferenceCategory android:title="AD"  android:key="adsCategory">
+        <Preference
+            android:key="ads"
+            android:summary="Purchase app to remove ads"
+            android:title="Remove Ads" />
+    </PreferenceCategory>-->
+    
+    <PreferenceCategory android:title="Text" >
+        <CheckBoxPreference android:title="Show Alphabet" android:key="SHOW_ALPHABET_LETTER"  android:defaultValue="true"  android:summary="(Note: Applicable only for Alphabets)"/>    
+    </PreferenceCategory>
+    
+	<PreferenceCategory android:title="Word" >
+       <CheckBoxPreference android:title="Show Word" android:key="SHOW_WORDS"  android:defaultValue="true" />
+    </PreferenceCategory>  
+    
+	<PreferenceCategory android:title="NOTIFICATION" >
+       <CheckBoxPreference android:title="Notification" android:key="NOTIFICATION"  android:defaultValue="true" android:summary="Notify me to teach my kid"/>
+    </PreferenceCategory>  
+
+   
+</PreferenceScreen>

@@ -1,0 +1,78 @@
+<resources>
+
+    <!--
+        Base application theme, dependent on API level. This theme is replaced
+        by AppBaseTheme from res/values-vXX/styles.xml on newer devices.
+    -->
+    <style name="AppBaseTheme" parent="android:Theme.Light">
+        <!--
+            Theme customizations available in newer API levels can go in
+            res/values-vXX/styles.xml, while customizations related to
+            backward-compatibility can go here.
+        -->
+    </style>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+
+        <!--disables the automatic enforcement of edge-to-edge UI in Android 15-->
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+
+        <item name="android:statusBarColor">@color/colorPrimary</item>
+
+    </style>
+
+    <style name="AppTheme_bar" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+
+        <!--disables the automatic enforcement of edge-to-edge UI in Android 15-->
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+
+        <item name="android:statusBarColor">@color/colorPrimary</item>
+
+    </style>
+    
+    <style name="dialog" parent="@android:style/Theme.Dialog">
+    <item name="android:windowBackground">@null</item>
+     
+
+ </style>
+
+    <style name="AppTheme_New" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Customize your theme here. -->
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+
+    <style name="GalleryToolbarBackArrow">
+        <item name="android:textColorSecondary">@color/white</item>
+    </style>
+
+ 
+	<!-- Style to use for ALL text views (including FontTextView) -->
+
+	
+	<!-- Text appearance to use for ALL text views (including FontTextView) -->
+	<!--<style name="MyTextAppearanceNormal">
+		<item name="font">fonts</item>
+	</style>
+	<style name="MyTextAppearanceBold" >
+		<item name="font">fonts</item>
+		<item name="android:textStyle">bold</item>
+	</style>-->
+</resources>

@@ -1,0 +1,430 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.coderays.abcdforkids"
+4    android:versionCode="36"
+5    android:versionName="3.2" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="35" />
+10
+11    <supports-screens
+11-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:5:5-10:40
+12        android:anyDensity="true"
+12-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:6:9-34
+13        android:largeScreens="true"
+13-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:7:9-36
+14        android:normalScreens="true"
+14-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:8:9-37
+15        android:smallScreens="true"
+15-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:9:9-36
+16        android:xlargeScreens="true" />
+16-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:10:9-37
+17
+18    <uses-permission android:name="android.permission.INTERNET" />
+18-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:12:5-67
+18-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:12:22-64
+19    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+19-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:13:5-79
+19-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:13:22-76
+20    <uses-permission android:name="android.permission.WAKE_LOCK" />
+20-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:14:5-68
+20-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:14:22-65
+21    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+21-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:15:5-81
+21-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:15:22-78
+22    <uses-permission android:name="com.android.vending.BILLING" />
+22-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:16:5-67
+22-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:16:22-64
+23    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+23-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:17:5-77
+23-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:17:22-74
+24    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+24-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:18:5-77
+24-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:18:22-74
+25    <uses-permission android:name="com.android.alarm.permission.SET_ALARM" />
+25-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:19:5-78
+25-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:19:22-75
+26
+27    <queries>
+27-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:12:5-19:15
+28        <intent>
+28-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:13:9-15:18
+29            <action android:name="com.android.vending.billing.InAppBillingService.BIND" />
+29-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:14:13-91
+29-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:14:21-88
+30        </intent>
+31        <intent>
+31-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:16:9-18:18
+32            <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND" />
+32-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:17:13-116
+32-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:17:21-113
+33        </intent>
+34    </queries>
+35
+36    <permission
+36-->[androidx.core:core:1.15.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\2f03676efc5aed84fbeeee5f1cd85040\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+37        android:name="com.coderays.abcdforkids.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+37-->[androidx.core:core:1.15.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\2f03676efc5aed84fbeeee5f1cd85040\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+38        android:protectionLevel="signature" />
+38-->[androidx.core:core:1.15.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\2f03676efc5aed84fbeeee5f1cd85040\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+39
+40    <uses-permission android:name="com.coderays.abcdforkids.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+40-->[androidx.core:core:1.15.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\2f03676efc5aed84fbeeee5f1cd85040\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+40-->[androidx.core:core:1.15.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\2f03676efc5aed84fbeeee5f1cd85040\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+41
+42    <application
+42-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:21:5-127:19
+43        android:name="com.coderays.abcdforkids.utils.App"
+43-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:22:9-34
+44        android:allowBackup="false"
+44-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:23:9-36
+45        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+45-->[androidx.core:core:1.15.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\2f03676efc5aed84fbeeee5f1cd85040\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+46        android:debuggable="true"
+47        android:enableOnBackInvokedCallback="true"
+47-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:24:9-51
+48        android:extractNativeLibs="true"
+49        android:icon="@mipmap/ic_launcher"
+49-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:25:9-43
+50        android:label="@string/app_name"
+50-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:26:9-41
+51        android:largeHeap="true"
+51-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:27:9-33
+52        android:networkSecurityConfig="@xml/network_security_config"
+52-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:28:9-69
+53        android:roundIcon="@mipmap/ic_launcher_round"
+53-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:29:9-54
+54        android:testOnly="true"
+55        android:theme="@style/AppTheme" >
+55-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:30:9-40
+56        <meta-data
+56-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:32:9-34:35
+57            android:name="android.max_aspect"
+57-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:33:13-46
+58            android:value="2.1" />
+58-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:34:13-32
+59
+60        <activity
+60-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:36:9-70:20
+61            android:name="com.coderays.abcdforkids.activity.MainActivity"
+61-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:37:13-50
+62            android:exported="true"
+62-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:38:13-36
+63            android:label="@string/app_name"
+63-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:39:13-45
+64            android:theme="@style/AppTheme" >
+64-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:41:13-44
+65            <intent-filter>
+65-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:43:13-47:29
+66                <action android:name="android.intent.action.MAIN" />
+66-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:44:17-69
+66-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:44:25-66
+67
+68                <category android:name="android.intent.category.LAUNCHER" />
+68-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:46:17-77
+68-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:46:27-74
+69            </intent-filter>
+70            <intent-filter>
+70-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:49:13-67:29
+71
+72                <!-- <data android:scheme="abcdforkids" android:host="open" /> -->
+73                <action android:name="android.intent.action.VIEW" />
+73-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:52:17-69
+73-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:52:25-66
+74
+75                <category android:name="android.intent.category.DEFAULT" />
+75-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:54:17-76
+75-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:54:27-73
+76                <category android:name="android.intent.category.BROWSABLE" />
+76-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:55:17-78
+76-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:55:27-75
+77
+78                <data
+78-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:57:17-59:46
+79                    android:host="abcdforkids.coderays.com"
+79-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:58:21-60
+80                    android:scheme="https" />
+80-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:59:21-43
+81                <data
+81-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:57:17-59:46
+82                    android:host="abcdforkids.coderays.com"
+82-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:58:21-60
+83                    android:scheme="http" />
+83-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:59:21-43
+84                <data
+84-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:57:17-59:46
+85                    android:host="abcdforkids.coderays.com"
+85-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:58:21-60
+86                    android:pathPrefix="/learn"
+86-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:65:21-48
+87                    android:scheme="http" />
+87-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:59:21-43
+88            </intent-filter>
+89        </activity>
+90        <activity
+90-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:72:9-74:47
+91            android:name="com.coderays.abcdforkids.activity.UpdateActivity"
+91-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:73:13-52
+92            android:theme="@style/AppTheme" />
+92-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:74:13-44
+93        <activity
+93-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:75:9-78:47
+94            android:name="com.coderays.abcdforkids.activity.ViewPagerActivity"
+94-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:76:13-55
+95            android:theme="@style/AppTheme" />
+95-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:78:13-44
+96        <activity
+96-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:79:9-82:47
+97            android:name="com.coderays.abcdforkids.activity.ViewPagerObjectActivity"
+97-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:80:13-61
+98            android:configChanges="orientation|screenSize"
+98-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:81:13-59
+99            android:theme="@style/AppTheme" />
+99-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:82:13-44
+100        <activity
+100-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:83:9-85:47
+101            android:name="com.coderays.abcdforkids.game.GameActivity"
+101-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:84:13-46
+102            android:theme="@style/AppTheme" />
+102-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:85:13-44
+103        <activity
+103-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:86:9-88:47
+104            android:name="com.coderays.abcdforkids.game.GameDashboard"
+104-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:87:13-47
+105            android:theme="@style/AppTheme" />
+105-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:88:13-44
+106        <activity
+106-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:89:9-91:47
+107            android:name="com.coderays.abcdforkids.activity.BrowserActivity"
+107-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:90:13-53
+108            android:theme="@style/AppTheme" />
+108-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:91:13-44
+109        <activity
+109-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:92:9-94:67
+110            android:name="com.coderays.abcdforkids.activity.DonateActivity"
+110-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:93:13-52
+111            android:theme="@style/Theme.AppCompat.Light.Dialog" />
+111-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:94:13-64
+112        <activity
+112-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:95:9-98:51
+113            android:name="com.coderays.abcdforkids.activity.SettingsDashboard"
+113-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:96:13-55
+114            android:label="@string/options"
+114-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:97:13-44
+115            android:theme="@style/AppTheme_bar" />
+115-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:98:13-48
+116        <activity
+116-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:100:9-103:51
+117            android:name="com.coderays.abcdforkids.activity.AlphabetSettingsActivity"
+117-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:101:13-62
+118            android:label="@string/action_settings"
+118-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:102:13-52
+119            android:theme="@style/AppTheme_bar" />
+119-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:103:13-48
+120        <activity android:name="com.coderays.abcdforkids.activity.BaseActivity" />
+120-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:105:9-59
+120-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:105:19-56
+121        <activity
+121-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:107:9-110:40
+122            android:name="com.coderays.abcdforkids.activity.NotificationPermissionActivity"
+122-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:108:13-68
+123            android:exported="false"
+123-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:110:13-37
+124            android:theme="@style/AppTheme_bar" />
+124-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:109:13-48
+125
+126        <receiver
+126-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:113:9-115:38
+127            android:name="com.coderays.abcdforkids.alarm.AlarmReceiver"
+127-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:114:13-48
+128            android:exported="true" />
+128-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:115:13-36
+129        <receiver
+129-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:116:9-126:20
+130            android:name="com.coderays.abcdforkids.alarm.BootCompletedReceiver"
+130-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:117:13-56
+131            android:enabled="true"
+131-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:118:13-35
+132            android:exported="true" >
+132-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:119:13-36
+133            <intent-filter>
+133-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:120:13-125:29
+134                <action android:name="android.intent.action.BOOT_COMPLETED" />
+134-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:121:17-79
+134-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:121:25-76
+135                <action android:name="android.intent.action.DATE_CHANGED" />
+135-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:122:17-77
+135-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:122:25-74
+136                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+136-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:123:17-82
+136-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:123:25-79
+137                <action android:name="android.intent.action.REBOOT" />
+137-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:124:17-71
+137-->D:\ABCD_FOR_KIDS\ABCD_FOR_KIDS\app\src\main\AndroidManifest.xml:124:25-68
+138            </intent-filter>
+139        </receiver>
+140
+141        <meta-data
+141-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:22:9-24:37
+142            android:name="com.google.android.play.billingclient.version"
+142-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:23:13-73
+143            android:value="7.1.1" />
+143-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:24:13-34
+144
+145        <activity
+145-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:26:9-30:75
+146            android:name="com.android.billingclient.api.ProxyBillingActivity"
+146-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:27:13-78
+147            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+147-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:28:13-96
+148            android:exported="false"
+148-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:29:13-37
+149            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+149-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:30:13-72
+150        <activity
+150-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:31:9-35:75
+151            android:name="com.android.billingclient.api.ProxyBillingActivityV2"
+151-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:32:13-80
+152            android:configChanges="keyboard|keyboardHidden|screenLayout|screenSize|orientation"
+152-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:33:13-96
+153            android:exported="false"
+153-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:34:13-37
+154            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+154-->[com.android.billingclient:billing:7.1.1] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8e7666a73694f8d32f0c0679c62c862b\transformed\jetified-billing-7.1.1\AndroidManifest.xml:35:13-72
+155        <activity
+155-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\7a312fd8afbe240701b20e53864b39dd\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+156            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+156-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\7a312fd8afbe240701b20e53864b39dd\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+157            android:exported="false"
+157-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\7a312fd8afbe240701b20e53864b39dd\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+158            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+158-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\7a312fd8afbe240701b20e53864b39dd\transformed\jetified-play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+159
+160        <meta-data
+160-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\aab7a3f5aac6b5a2c0d28d0e21f822cf\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+161            android:name="com.google.android.gms.version"
+161-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\aab7a3f5aac6b5a2c0d28d0e21f822cf\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+162            android:value="@integer/google_play_services_version" />
+162-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\aab7a3f5aac6b5a2c0d28d0e21f822cf\transformed\jetified-play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+163
+164        <provider
+164-->[androidx.emoji2:emoji2:1.3.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\c0c2324eefc70e549dcbadedad00bdf1\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+165            android:name="androidx.startup.InitializationProvider"
+165-->[androidx.emoji2:emoji2:1.3.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\c0c2324eefc70e549dcbadedad00bdf1\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+166            android:authorities="com.coderays.abcdforkids.androidx-startup"
+166-->[androidx.emoji2:emoji2:1.3.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\c0c2324eefc70e549dcbadedad00bdf1\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+167            android:exported="false" >
+167-->[androidx.emoji2:emoji2:1.3.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\c0c2324eefc70e549dcbadedad00bdf1\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+168            <meta-data
+168-->[androidx.emoji2:emoji2:1.3.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\c0c2324eefc70e549dcbadedad00bdf1\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+169                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+169-->[androidx.emoji2:emoji2:1.3.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\c0c2324eefc70e549dcbadedad00bdf1\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+170                android:value="androidx.startup" />
+170-->[androidx.emoji2:emoji2:1.3.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\c0c2324eefc70e549dcbadedad00bdf1\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+171            <meta-data
+171-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\nigil\.gradle\caches\8.12.1\transforms\6a2231a24c1e5bda6b524a6a1ac8bafe\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+172                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+172-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\nigil\.gradle\caches\8.12.1\transforms\6a2231a24c1e5bda6b524a6a1ac8bafe\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+173                android:value="androidx.startup" />
+173-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\nigil\.gradle\caches\8.12.1\transforms\6a2231a24c1e5bda6b524a6a1ac8bafe\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+174            <meta-data
+174-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+175                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+175-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+176                android:value="androidx.startup" />
+176-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+177        </provider>
+178
+179        <uses-library
+179-->[androidx.window:window:1.0.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\1fc0b2254237e6fc7f8dc9af539eccfb\transformed\jetified-window-1.0.0\AndroidManifest.xml:25:9-27:40
+180            android:name="androidx.window.extensions"
+180-->[androidx.window:window:1.0.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\1fc0b2254237e6fc7f8dc9af539eccfb\transformed\jetified-window-1.0.0\AndroidManifest.xml:26:13-54
+181            android:required="false" />
+181-->[androidx.window:window:1.0.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\1fc0b2254237e6fc7f8dc9af539eccfb\transformed\jetified-window-1.0.0\AndroidManifest.xml:27:13-37
+182        <uses-library
+182-->[androidx.window:window:1.0.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\1fc0b2254237e6fc7f8dc9af539eccfb\transformed\jetified-window-1.0.0\AndroidManifest.xml:28:9-30:40
+183            android:name="androidx.window.sidecar"
+183-->[androidx.window:window:1.0.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\1fc0b2254237e6fc7f8dc9af539eccfb\transformed\jetified-window-1.0.0\AndroidManifest.xml:29:13-51
+184            android:required="false" />
+184-->[androidx.window:window:1.0.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\1fc0b2254237e6fc7f8dc9af539eccfb\transformed\jetified-window-1.0.0\AndroidManifest.xml:30:13-37
+185
+186        <service
+186-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\nigil\.gradle\caches\8.12.1\transforms\0c39db66a4ab8ed90264765359c49235\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:28:9-34:19
+187            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+187-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\nigil\.gradle\caches\8.12.1\transforms\0c39db66a4ab8ed90264765359c49235\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:29:13-103
+188            android:exported="false" >
+188-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\nigil\.gradle\caches\8.12.1\transforms\0c39db66a4ab8ed90264765359c49235\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:30:13-37
+189            <meta-data
+189-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\nigil\.gradle\caches\8.12.1\transforms\0c39db66a4ab8ed90264765359c49235\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:31:13-33:39
+190                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+190-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\nigil\.gradle\caches\8.12.1\transforms\0c39db66a4ab8ed90264765359c49235\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:32:17-94
+191                android:value="cct" />
+191-->[com.google.android.datatransport:transport-backend-cct:3.1.8] C:\Users\nigil\.gradle\caches\8.12.1\transforms\0c39db66a4ab8ed90264765359c49235\transformed\jetified-transport-backend-cct-3.1.8\AndroidManifest.xml:33:17-36
+192        </service>
+193        <service
+193-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8ba7bd957194a86e6c6c51afadb83fee\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:26:9-30:19
+194            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+194-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8ba7bd957194a86e6c6c51afadb83fee\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:27:13-117
+195            android:exported="false"
+195-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8ba7bd957194a86e6c6c51afadb83fee\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:28:13-37
+196            android:permission="android.permission.BIND_JOB_SERVICE" >
+196-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8ba7bd957194a86e6c6c51afadb83fee\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:29:13-69
+197        </service>
+198
+199        <receiver
+199-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8ba7bd957194a86e6c6c51afadb83fee\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:32:9-34:40
+200            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+200-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8ba7bd957194a86e6c6c51afadb83fee\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:33:13-132
+201            android:exported="false" />
+201-->[com.google.android.datatransport:transport-runtime:3.1.8] C:\Users\nigil\.gradle\caches\8.12.1\transforms\8ba7bd957194a86e6c6c51afadb83fee\transformed\jetified-transport-runtime-3.1.8\AndroidManifest.xml:34:13-37
+202        <receiver
+202-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+203            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+203-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+204            android:directBootAware="false"
+204-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+205            android:enabled="true"
+205-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+206            android:exported="true"
+206-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+207            android:permission="android.permission.DUMP" >
+207-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+208            <intent-filter>
+208-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+209                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+209-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+209-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+210            </intent-filter>
+211            <intent-filter>
+211-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+212                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+212-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+212-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+213            </intent-filter>
+214            <intent-filter>
+214-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+215                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+215-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+215-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+216            </intent-filter>
+217            <intent-filter>
+217-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+218                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+218-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+218-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\nigil\.gradle\caches\8.12.1\transforms\b67ed90e18ad1e12349eb9b3fc0114b4\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+219            </intent-filter>
+220        </receiver> <!-- The activities will be merged into the manifest of the hosting app. -->
+221        <activity
+221-->[com.google.android.play:core-common:2.0.4] C:\Users\nigil\.gradle\caches\8.12.1\transforms\db5a0feb194b98993ef31c449d7de0cc\transformed\jetified-core-common-2.0.4\AndroidManifest.xml:14:9-18:65
+222            android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity"
+222-->[com.google.android.play:core-common:2.0.4] C:\Users\nigil\.gradle\caches\8.12.1\transforms\db5a0feb194b98993ef31c449d7de0cc\transformed\jetified-core-common-2.0.4\AndroidManifest.xml:15:13-93
+223            android:exported="false"
+223-->[com.google.android.play:core-common:2.0.4] C:\Users\nigil\.gradle\caches\8.12.1\transforms\db5a0feb194b98993ef31c449d7de0cc\transformed\jetified-core-common-2.0.4\AndroidManifest.xml:16:13-37
+224            android:stateNotNeeded="true"
+224-->[com.google.android.play:core-common:2.0.4] C:\Users\nigil\.gradle\caches\8.12.1\transforms\db5a0feb194b98993ef31c449d7de0cc\transformed\jetified-core-common-2.0.4\AndroidManifest.xml:17:13-42
+225            android:theme="@style/Theme.PlayCore.Transparent" />
+225-->[com.google.android.play:core-common:2.0.4] C:\Users\nigil\.gradle\caches\8.12.1\transforms\db5a0feb194b98993ef31c449d7de0cc\transformed\jetified-core-common-2.0.4\AndroidManifest.xml:18:13-62
+226    </application>
+227
+228</manifest>

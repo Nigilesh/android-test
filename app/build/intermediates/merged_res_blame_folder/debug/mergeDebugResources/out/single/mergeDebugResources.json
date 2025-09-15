@@ -1,0 +1,3550 @@
+[
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_boat.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/boat.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_policecar.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/policecar.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_dog.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/dog.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_f.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/f.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_fireman.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_fireman.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_head.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_head.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_eyes.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/eyes.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_big.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_big.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_celery.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/celery.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_very.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_very.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_quill.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/quill.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_draw.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_draw.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_u.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/u.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_fruits.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/fruits.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_yak.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/yak.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_xray.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/xray.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_june.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/june.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ten.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ten.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_apricot.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/apricot.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_mars.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/mars.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_orange.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/orange.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_me.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_me.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_buy_btn.webp.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/buy_btn.webp"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_star.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/star.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_bed.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_bed.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout-land_game_grid_list.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout-land/game_grid_list.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_mercury.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/mercury.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_saw.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_saw.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap_feedback.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap/feedback.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_porcupine.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/porcupine.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_or.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_or.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_now.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_now.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_tiger.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/tiger.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_buffalo.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/buffalo.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-hdpi_lock.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-hdpi/lock.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_piano.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/piano.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_volcano.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/volcano.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_toolbar_layout.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/toolbar_layout.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_us.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_us.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_reindeer.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/reindeer.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_flowers.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/flowers.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_cheek.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/cheek.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_hen.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/hen.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ironbox.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ironbox.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xxhdpi_star.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xxhdpi/star.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_nov.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/nov.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_them.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_them.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_only.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_only.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_dec.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/dec.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_how.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_how.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_mosque.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_mosque.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_oct.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/oct.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_armytanker.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/armytanker.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_tongue.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/tongue.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_tapaudio.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/tapaudio.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_good.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/good.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_song.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_song.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_brd_kingfisher.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/brd_kingfisher.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_girl.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_girl.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_with.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_with.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_done.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_done.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_axe.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/axe.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_no.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_no.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_good.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_good.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_settings_hindi_icon.webp.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/settings_hindi_icon.webp"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-mdpi_star.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-mdpi/star.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_name.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_name.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_rocket.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/rocket.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_shark.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/shark.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_mulberries.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/mulberries.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_nib.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/nib.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_buypro_layout.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/buypro_layout.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_j.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/j.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_but.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_but.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_eggplant.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/eggplant.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ivygourd.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ivygourd.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_sing.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_sing.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_does.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_does.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_thigh.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/thigh.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_letslearn_alphabets.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/letslearn_alphabets.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_game_dashboard.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/game_dashboard.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_iceboat.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/iceboat.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_on.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_on.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_quiver.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/quiver.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_cherries.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/cherries.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_put.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_put.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_organs.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/organs.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_ask.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_ask.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_eagle.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/eagle.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_flamingo.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/flamingo.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_leg.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/leg.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout-land_game_activity_main.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout-land/game_activity_main.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_was.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_was.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_crow.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/crow.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_cucumber.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/cucumber.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_play.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/play.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_yarn.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/yarn.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_solar_title.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/solar_title.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_if.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_if.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_box_selected.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/box_selected.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_seven.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/seven.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/font_comic_sans_ms.ttf.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/font/comic_sans_ms.ttf"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_horsecart.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/horsecart.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_postoffice.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_postoffice.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_updatescreen.webp.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/updatescreen.webp"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_temple.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_temple.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_left.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/left.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_inchtape.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/inchtape.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_artist.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_artist.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_once.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_once.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_head.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/head.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_bell.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/bell.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ladiesfinger.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ladiesfinger.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ball.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ball.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_plums.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/plums.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_jupiter.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/jupiter.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_melon.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/melon.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_settings_notification.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/settings_notification.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout-land_activity_main.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout-land/activity_main.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_camel.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/camel.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xhdpi_star.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xhdpi/star.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_cabbage.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/cabbage.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_had.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_had.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_tankerlorry.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/tankerlorry.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_circle.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/circle.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_xerophyte.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/xerophyte.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_aquarium.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_aquarium.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_oyster.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/oyster.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_chariot.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/chariot.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_car.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/car.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_mirror.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/mirror.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_fisherman.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_fisherman.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_hammer.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/hammer.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_seventeen.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/seventeen.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_jellyfish.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/jellyfish.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_alphabet.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/alphabet.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_kettle.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/kettle.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_dates.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/dates.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_fire.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_fire.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_vaccumcleaner.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/vaccumcleaner.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_jackfruit.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/jackfruit.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_auto.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/auto.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_they.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_they.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_valve.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/valve.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_your.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_your.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_wolf.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/wolf.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_moose.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/moose.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_spinach.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/spinach.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_settings_dashboard.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/settings_dashboard.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_rectangle.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/rectangle.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_grow.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_grow.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_vulture.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/vulture.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_butterfly.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/butterfly.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_uniform.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/uniform.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_march.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/march.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_game_grid_list.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/game_grid_list.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_bike.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/bike.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_yes.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_yes.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_zucchini.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/zucchini.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_xigua.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/xigua.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_heart.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/heart.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_foot.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/foot.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_mason.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_mason.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ginger.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ginger.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_woodpecker.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/woodpecker.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_settings_fragment.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/settings_fragment.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_bus.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/bus.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_yacht.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/yacht.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_jan.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/jan.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_fan.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/fan.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_carrot.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/carrot.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_limabeans.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/limabeans.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_letslearn_birds.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/letslearn_birds.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_notify_icon.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/notify_icon.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_tryagain.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/tryagain.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_chopper.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/chopper.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_random.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/random.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_volleyball.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/volleyball.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-mdpi_settings.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-mdpi/settings.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_xiphias.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/xiphias.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_panther.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/panther.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_deliveryboy.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_deliveryboy.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_teacher.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_teacher.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_did.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_did.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_eighteen.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/eighteen.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_telescope.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/telescope.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_scissors.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/scissors.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_panda.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/panda.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_joker.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_joker.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_rope.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/rope.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_q.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/q.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_r.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/r.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout-land_game_dashboard.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout-land/game_dashboard.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_an.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_an.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_utensils.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/utensils.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_be.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_be.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_small.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_small.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_strawberries.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/strawberries.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_kayak.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/kayak.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_body.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/body.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_goat.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/goat.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_fuelstation.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_fuelstation.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_cake.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/cake.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_lemon.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/lemon.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_time.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_time.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_apple.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/apple.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_more_icon.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/more_icon.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_policestation.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_policestation.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_sightwords.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/sightwords.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_scallion.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/scallion.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_much.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_much.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_tortoise.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/tortoise.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_quadruplets.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/quadruplets.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_uproot.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/uproot.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_fig.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/fig.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_feb.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/feb.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_doinggreat.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/doinggreat.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_what.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_what.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_t.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/t.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_up.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_up.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_aeroplane.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/aeroplane.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_any.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_any.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_robot.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/robot.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xxxhdpi_star.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xxxhdpi/star.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_venus.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/venus.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ears.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ears.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_anteater.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/anteater.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ship.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ship.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_bird.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_bird.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_airport.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_airport.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_chruch.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_chruch.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_chin.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/chin.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_mug.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/mug.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_baby.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_baby.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable-xxxhdpi_ic_launcher_background.png.flat",
+        "source": "com.coderays.abcdforkids.app-pngs-43:/drawable-xxxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_cheetah.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/cheetah.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_kangaroo.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/kangaroo.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_mobile.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/mobile.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_tie.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/tie.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_viewpager_main.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/viewpager_main.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_chayote.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/chayote.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_her.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_her.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_hand.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_hand.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_sunday.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/sunday.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_kiwi.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/kiwi.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ink.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ink.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_tomato.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/tomato.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_zeester.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/zeester.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xxhdpi_feedback.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xxhdpi/feedback.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_home_btn.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/home_btn.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_earth.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/earth.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_here.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_here.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_garlic.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/garlic.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_stadium.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_stadium.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_not.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_not.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_wrist.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/wrist.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_mouth.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/mouth.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_drums.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/drums.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_game.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_game.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_vegetables.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/vegetables.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_e.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/e.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_tricycle.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/tricycle.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_baker.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_baker.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_worm.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/worm.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_v.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/v.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_zeppelin.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/zeppelin.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_brd_seagull.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/brd_seagull.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_the.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_the.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_elephant.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/elephant.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_rain.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_rain.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_warm.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_warm.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_for.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_for.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_van.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/van.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_letslearn_profession.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/letslearn_profession.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_purple.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/purple.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_will.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_will.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_viewpager_item.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/viewpager_item.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_twenty.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/twenty.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_rattle.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/rattle.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_brd_turkey.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/brd_turkey.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_c.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/c.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_honey.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/honey.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_crown.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/crown.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_wallet.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/wallet.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_goes.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_goes.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_book.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/book.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_activity_main_wrapper.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/activity_main_wrapper.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_yogurt.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/yogurt.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_themepark.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_themepark.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_walrus.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/walrus.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_questionmark.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/questionmark.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_zoo.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/zoo.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_potato.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/potato.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap_lock.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap/lock.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_xmaxtree.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/xmaxtree.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_update_layout.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/update_layout.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_honeybee.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/honeybee.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_that.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_that.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_banana.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/banana.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_buy.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_buy.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_dirtbike.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/dirtbike.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_needle.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/needle.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_z.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/z.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_duck.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/duck.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_insects.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/insects.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-hdpi_feedback.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-hdpi/feedback.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_mon.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/mon.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_jar.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/jar.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ear.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ear.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_nine.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/nine.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_submarine.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/submarine.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_television.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/television.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_milk.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/milk.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_stop.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_stop.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_elbow.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/elbow.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_rainbow.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/rainbow.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_flag.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/flag.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_speaker.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/speaker.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_gojiberries.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/gojiberries.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_bulb.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/bulb.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_snow.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/snow.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pineapple.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pineapple.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_soldier.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_soldier.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_spider.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/spider.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_broccoli.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/broccoli.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_come.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_come.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_just.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_just.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable-ldpi_ic_launcher_background.png.flat",
+        "source": "com.coderays.abcdforkids.app-pngs-43:/drawable-ldpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_grey.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/grey.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pedalboat.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pedalboat.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_leg.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_leg.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_mechanic.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_mechanic.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_y.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/y.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_baseline_lock_open_white_48.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/baseline_lock_open_white_48.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_chimpanzee.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/chimpanzee.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_been.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_been.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_over.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_over.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.coderays.abcdforkids.app-pngs-43:/drawable-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_four.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/four.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_monkey.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/monkey.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_quail.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/quail.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout-land_viewpager_item.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout-land/viewpager_item.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_rhinoceros.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/rhinoceros.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_some.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_some.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_restaurant.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_restaurant.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_net.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/net.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_rat.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/rat.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_knee.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/knee.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_concretemixer.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/concretemixer.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_rickshaw.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/rickshaw.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_egg.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_egg.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_nest.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/nest.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_peach.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/peach.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_letslearn_animals.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/letslearn_animals.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_zebracrossing.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/zebracrossing.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_too.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_too.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_hexagon.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/hexagon.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_saturn.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/saturn.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_truck.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/truck.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_soon.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_soon.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_giraffe.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/giraffe.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_one.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/one.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_twelve.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/twelve.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_b.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/b.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_fantastic.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/fantastic.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_ran.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_ran.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_fly.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_fly.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_when.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_when.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_zodiac.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/zodiac.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_quartz.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/quartz.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_shoe.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_shoe.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_instruments.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/instruments.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_w.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/w.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_like.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_like.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_fingers.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/fingers.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_motorboat.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/motorboat.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_it.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_it.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_magician.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_magician.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ukulele.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ukulele.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_look.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_look.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_both.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_both.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_cut.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_cut.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_mango.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/mango.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_made.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_made.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_yoyo.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/yoyo.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_stars.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/stars.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_blue.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/blue.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_x.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/x.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_own.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_own.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_this.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_this.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_icecubes.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/icecubes.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-mdpi_share.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-mdpi/share.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_lipstick.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/lipstick.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout-land_homescreen_custom_list.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout-land/homescreen_custom_list.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_balloon.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/balloon.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_juice.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/juice.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_octagon.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/octagon.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_elephantseal.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/elephantseal.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_key.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/key.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_yashmak.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/yashmak.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_snail.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/snail.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_go.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_go.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_house.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/house.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_crane.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/crane.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_top.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_top.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_oval.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/oval.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_a.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/a.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable-mdpi_ic_launcher_background.png.flat",
+        "source": "com.coderays.abcdforkids.app-pngs-43:/drawable-mdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_veterinarydoctor.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_veterinarydoctor.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_squirrel.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/squirrel.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_want.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_want.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_activity_main.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_fire.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/fire.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_as.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_as.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_toes.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/toes.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_dinosaur.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/dinosaur.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_glass.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/glass.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_papaya.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/papaya.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_and.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_and.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xhdpi_feedback.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xhdpi/feedback.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_bittergourd.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/bittergourd.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_snake.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/snake.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pea.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pea.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_say.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_say.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_show.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_show.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_you.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_you.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_at.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_at.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_may.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_may.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_feedback.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/feedback.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_into.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_into.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_zoo.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_zoo.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_xylophone.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/xylophone.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_way.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_way.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_sep.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/sep.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xxhdpi_lock.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xxhdpi/lock.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_grapes.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/grapes.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_forehead.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/forehead.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_live.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_live.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_narrowboat.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/narrowboat.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_laboratory.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_laboratory.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pot.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pot.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_upward.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/upward.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_sit.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_sit.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_day.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_day.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_jaguar.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/jaguar.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_yolk.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/yolk.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.coderays.abcdforkids.app-pngs-43:/drawable-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-hdpi_star.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-hdpi/star.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_yawn.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/yawn.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_seed.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_seed.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_like.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/like.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_gooseberries.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/gooseberries.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_cross.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/cross.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_semicircle.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/semicircle.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_settings_share.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/settings_share.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_neck.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/neck.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_arm.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/arm.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_bicycle.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/bicycle.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_he.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_he.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ufo.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ufo.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_game_list_item.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/game_list_item.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_curryleaves.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/curryleaves.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xxxhdpi_share.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xxxhdpi/share.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_nail.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/nail.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_clock.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/clock.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_sheep.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/sheep.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_two.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/two.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_box_text_color.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/box_text_color.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_zeepaard.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/zeepaard.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_ride.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_ride.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_fireengine.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/fireengine.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_brd_crane.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/brd_crane.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_h.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/h.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_zigzag.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/zigzag.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_many.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_many.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_queen.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/queen.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_postman.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_postman.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_hamster.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/hamster.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_object_dashboard.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/object_dashboard.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_why.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_why.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ostrich.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ostrich.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_alligator.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/alligator.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_brd_stork.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/brd_stork.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_cranberries.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/cranberries.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_lotus.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/lotus.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_envelope.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/envelope.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout-land_alphabet.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout-land/alphabet.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable-xxhdpi_ic_launcher_background.png.flat",
+        "source": "com.coderays.abcdforkids.app-pngs-43:/drawable-xxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_black.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/black.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_violet.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/violet.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_is.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_is.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_ic_restore_background.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/ic_restore_background.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_globe.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/globe.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable-anydpi-v24_ic_launcher_background.xml.flat",
+        "source": "com.coderays.abcdforkids.app-pngs-43:/drawable-anydpi-v24/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_man.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_man.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_chest.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/chest.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout-land_game_list_item.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout-land/game_list_item.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_greenbeans.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/greenbeans.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_knife.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/knife.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_bear.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/bear.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_can.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_can.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_boy.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_boy.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_horse.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/horse.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_jam.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/jam.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_xenops.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/xenops.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_parallelogram.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/parallelogram.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_our.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_our.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_library.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_library.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_superb.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/superb.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xxhdpi_share.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xxhdpi/share.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_its.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_its.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_walk.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_walk.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_d.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/d.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_cat.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/cat.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_polarbear.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/polarbear.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_trapezoid.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/trapezoid.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_buy_pro_notify_activity.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/buy_pro_notify_activity.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_caterpillar.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/caterpillar.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/font_appfont.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/font/appfont.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_help.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_help.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_three.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/three.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_anchor.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/anchor.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_lock.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/lock.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_whistle.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/whistle.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_progress.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/progress.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_wood.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_wood.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_mangoosteen.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/mangoosteen.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable-anydpi-v24_ic_launcher_foreground.xml.flat",
+        "source": "com.coderays.abcdforkids.app-pngs-43:/drawable-anydpi-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_o.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/o.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_brd_pelican.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/brd_pelican.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_toy.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_toy.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_hospital.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_hospital.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_custom_exit_dialog.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/custom_exit_dialog.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_nose.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/nose.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_lollipop.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/lollipop.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_nurse.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_nurse.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_watermelon.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/watermelon.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_have.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_have.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_nuts.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/nuts.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/xml_preferences.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/xml/preferences.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_am.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_am.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_proclain.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/proclain.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_excellent.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/excellent.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xxxhdpi_feedback.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xxxhdpi/feedback.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_awesome.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/awesome.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_chef.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_chef.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_potter.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_potter.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout-land_object_dashboard.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout-land/object_dashboard.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_uranus.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/uranus.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ivory.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ivory.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_grasshopper.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/grasshopper.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_run.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_run.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_use.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_use.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_custom_listview.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/custom_listview.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_iguana.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/iguana.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_powerplant.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_powerplant.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_painter.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_painter.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_tractor.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/tractor.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_blackberry.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/blackberry.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_right.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/right.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_gift.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/gift.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_watch.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/watch.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pomegranate.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pomegranate.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_him.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_him.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ridgedgourd.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ridgedgourd.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_quadrant.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/quadrant.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_scientist.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_scientist.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_said.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_said.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_sat.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/sat.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_quarter.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/quarter.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_zip.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/zip.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_train.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/train.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_blueberries.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/blueberries.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_notebook.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/notebook.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_deer.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/deer.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_came.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_came.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_read.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_read.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_great.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/great.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_unicycle.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/unicycle.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_umbrella.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/umbrella.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_from.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_from.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_stomach.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/stomach.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_to.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_to.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout-land_viewpager_main.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout-land/viewpager_main.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_jelly.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/jelly.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_away.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_away.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_doubledeckerbus.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/doubledeckerbus.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pumpkin.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pumpkin.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_carpenter.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_carpenter.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_activity_browser.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/activity_browser.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_egg.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/egg.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_full.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_full.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ultrasaurus.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ultrasaurus.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_were.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_were.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_door.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_door.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_raccoon.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/raccoon.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_leaf.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/leaf.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_brilliant.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/brilliant.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_viewpager_object_item.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/viewpager_object_item.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_red.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/red.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-mdpi_feedback.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-mdpi/feedback.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_nineteen.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/nineteen.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_work.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_work.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_neptune.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/neptune.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_eel.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/eel.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_railwaystation.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_railwaystation.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_fourteen.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/fourteen.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_fox.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/fox.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_umpire.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/umpire.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-hdpi_share.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-hdpi/share.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_hat.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/hat.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_teeth.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/teeth.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xxxhdpi_settings.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xxxhdpi/settings.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable-xhdpi_ic_launcher_background.png.flat",
+        "source": "com.coderays.abcdforkids.app-pngs-43:/drawable-xhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_keep.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_keep.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_ate.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_ate.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_mongoose.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/mongoose.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_fri.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/fri.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_animals.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/animals.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_knot.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/knot.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.coderays.abcdforkids.app-pngs-43:/drawable-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_gave.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_gave.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_give.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_give.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_dolphin.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/dolphin.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_caravel.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/caravel.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/font_comic_sans_ms_bold.ttf.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/font/comic_sans_ms_bold.ttf"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_fast.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_fast.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_chilli.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/chilli.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_minibus.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/minibus.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_zero.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/zero.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_helicopter.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/helicopter.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_gorilla.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/gorilla.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_yam.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/yam.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_rate_me.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/rate_me.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_yoga.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/yoga.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_white.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/white.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ankle.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ankle.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_donkey.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/donkey.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_letslearn_vegetables.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/letslearn_vegetables.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ape.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ape.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_glider.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/glider.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_pilot.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_pilot.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_wind.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_wind.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_may.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/may.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_know.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_know.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_jug.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/jug.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_beach.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_beach.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_maize.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/maize.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.coderays.abcdforkids.app-pngs-43:/drawable-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_wash.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_wash.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_viewpager_sightwords_item.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/viewpager_sightwords_item.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_astronaut.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/astronaut.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_yellow.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/yellow.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_doll.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_doll.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_hippopotamus.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/hippopotamus.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_zeeleeuw.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/zeeleeuw.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_icecream.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/icecream.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_hurt.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_hurt.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_home.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_home.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_jackal.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/jackal.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_g.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/g.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout-land_buypro_layout.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout-land/buypro_layout.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_back.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_back.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_artichoke.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/artichoke.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_wish.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_wish.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_mushroom.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/mushroom.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_got.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_got.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_brd_redparrot.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/brd_redparrot.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_july.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/july.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_broom.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/broom.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_queue.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/queue.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_thu.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/thu.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_hot.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_hot.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_gloves.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/gloves.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_fall.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_fall.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_crab.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/crab.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_joker.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/joker.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_taxi.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/taxi.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_xyster.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/xyster.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pink.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pink.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_btn_select.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/btn_select.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_candy.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/candy.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_wheat.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/wheat.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_tell.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_tell.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_square.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/square.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_jump.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_jump.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_homescreen_custom_list.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/homescreen_custom_list.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_koalabear.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/koalabear.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_april.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/april.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_privacy.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/privacy.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_octopus.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/octopus.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_lime.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/lime.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_diamond.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/diamond.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_onion.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/onion.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_hold.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_hold.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_find.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_find.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_busstop.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_busstop.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_lion.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/lion.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pig.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pig.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xxxhdpi_lock.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xxxhdpi/lock.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_kite.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/kite.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_his.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_his.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_long.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_long.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_parrot.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/parrot.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_replay.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/replay.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_six.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/six.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_eight.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/eight.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_hyena.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/hyena.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_vase.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/vase.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_roadroller.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/roadroller.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_engine.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/engine.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_outstanding.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/outstanding.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_i.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/i.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_must.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_must.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_sixteen.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/sixteen.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_wed.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/wed.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_p.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/p.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_letslearn_places.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/letslearn_places.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/xml_network_security_config.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_window.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/window.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_get.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_get.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_my.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_my.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_peacock.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/peacock.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_make.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_make.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_baseline_lock_white_48.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/baseline_lock_white_48.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_well.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_well.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_unicorn.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/unicorn.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_pick.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_pick.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_captain.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_captain.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_noodles.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/noodles.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_box.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_box.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_then.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_then.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_doctor.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_doctor.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_grass.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/grass.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_tue.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/tue.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_men.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_men.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_drumstick.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/drumstick.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ring.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ring.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_museum.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_museum.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_dustbin.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/dustbin.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_lorry.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/lorry.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_frog.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/frog.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_beetroot.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/beetroot.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_harbour.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_harbour.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_hummingbird.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/hummingbird.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_ad.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/ad.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_all.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_all.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_aug.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/aug.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_letslearn_fruits.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/letslearn_fruits.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_rose.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/rose.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_game_activity_main.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/game_activity_main.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_by.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_by.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable-ldpi_ic_launcher_foreground.png.flat",
+        "source": "com.coderays.abcdforkids.app-pngs-43:/drawable-ldpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_cow.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/cow.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ant.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ant.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.coderays.abcdforkids.app-pngs-43:/drawable-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_off.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_off.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_cauliflower.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/cauliflower.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_call.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_call.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_dice.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/dice.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_brd_swan.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/brd_swan.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_new.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_new.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_quilt.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/quilt.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_igloo.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/igloo.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_sun.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/sun.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_violin.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/violin.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_play.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_play.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_we.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_we.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_airballoon.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/airballoon.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_rate_btn.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/rate_btn.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_xeroxmachine.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/xeroxmachine.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_school.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_school.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_m.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/m.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_raspberry.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/raspberry.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_brown.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/brown.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_green.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/green.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_share.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/share.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_letslearn_colors.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/letslearn_colors.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_rabbit.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/rabbit.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_bullockcart.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/bullockcart.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_boat.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_boat.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_n.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/n.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_speaker_mute.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/speaker_mute.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ocean.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ocean.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_mosquito.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/mosquito.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap_settings.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap/settings.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xhdpi_share.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xhdpi/share.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_stop.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/stop.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_feet.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_feet.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_radish.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/radish.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_firestation.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_firestation.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_offroad.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/offroad.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_eleven.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/eleven.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_hill.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_hill.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_settings_menu.webp.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/settings_menu.webp"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_eat.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_eat.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_oil.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/oil.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_coconut.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/coconut.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_owl.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/owl.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xhdpi_settings.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xhdpi/settings.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_pull.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_pull.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_so.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_so.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_k.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/k.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_eye.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_eye.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pls_cinematheater.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pls_cinematheater.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_box_unselected.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/box_unselected.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_of.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_of.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_thirteen.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/thirteen.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_vest.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/vest.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-hdpi_settings.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-hdpi/settings.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_jet.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/jet.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pentagon.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pentagon.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_upon.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_upon.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-mdpi_lock.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-mdpi/lock.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_fifteen.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/fifteen.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_she.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_she.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_cold.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_cold.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_try.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_try.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_see.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_see.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_mountain.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/mountain.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_brd_pigeon.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/brd_pigeon.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_open.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_open.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_king.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/king.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_activity_notification_permission.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/activity_notification_permission.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/layout_alarm_permission_dialog.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/layout/alarm_permission_dialog.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xhdpi_lock.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xhdpi/lock.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_capsicum.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/capsicum.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_xraymachine.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/xraymachine.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_lantern.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/lantern.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_sculptor.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_sculptor.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_marvelous.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/marvelous.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_best.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_best.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_take.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_take.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap_share.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap/share.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_five.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/five.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_buy_pro1.webp.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/buy_pro1.webp"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_down.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_down.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_welldone.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/welldone.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable_notifications.webp.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/drawable/notifications.webp"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_out.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_out.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_zebra.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/zebra.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_letslearn_shapes.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/letslearn_shapes.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_newspaper.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/newspaper.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_toothbrush.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/toothbrush.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_scooter.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/scooter.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_triangle.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/triangle.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_went.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_went.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_tap.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/tap.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_jacket.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/jacket.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_avocado.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/avocado.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pros_driver.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pros_driver.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_brd_rooster.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/brd_rooster.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_brd_cuckoo.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/brd_cuckoo.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_tree.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/tree.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ambulance.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ambulance.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_jeep.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/jeep.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/drawable-hdpi_ic_launcher_background.png.flat",
+        "source": "com.coderays.abcdforkids.app-pngs-43:/drawable-hdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap_star.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap/star.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ladder.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ladder.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_lychee.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/lychee.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_who.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_who.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_fish.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/fish.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_moon.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/moon.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_letslearn_vehicles.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/letslearn_vehicles.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_let.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_let.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_pear.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/pear.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_kind.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_kind.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_brd_sparrow.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/brd_sparrow.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_has.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_has.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_waterfall.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/waterfall.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_l.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/l.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_s_dont.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/s_dont.mp3"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/mipmap-xxhdpi_settings.png.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/mipmap-xxhdpi/settings.png"
+    },
+    {
+        "merged": "com.coderays.abcdforkids.app-debug-47:/raw_ox.mp3.flat",
+        "source": "com.coderays.abcdforkids.app-main-49:/raw/ox.mp3"
+    }
+]

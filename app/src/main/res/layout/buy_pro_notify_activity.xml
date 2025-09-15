@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center">
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/buy_pro_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginLeft="8dp"
+                android:layout_marginRight="8dp"
+                android:layout_marginBottom="10dp"
+                android:text="@string/buy_pro_activity_title"
+                android:layout_marginTop="50dp"
+                android:textAppearance="?android:attr/textAppearanceLarge"
+                android:gravity="center"
+                android:lineSpacingExtra="2dp"
+                android:fontFamily="@font/comic_sans_ms_bold"/>
+            <TextView
+                android:fontFamily="@font/comic_sans_ms"
+                android:id="@+id/buy_pro_desc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginLeft="8dp"
+                android:layout_marginRight="8dp"
+                android:gravity="center"
+                android:text="@string/buy_pro_activity_desc"
+                android:lineSpacingExtra="2dp"
+                android:textSize="@dimen/cartoon_pack_font_size" />
+            <Button
+                android:id="@+id/removeAds"
+                style="?android:attr/buttonStyleSmall"
+                android:textAppearance="?android:attr/textAppearanceMedium"
+                android:layout_width="150dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="50dp"
+                android:background="@drawable/buy_btn"
+                android:textColor="@color/white" />
+        </LinearLayout>
+        </FrameLayout>
+    </ScrollView>
+</LinearLayout>

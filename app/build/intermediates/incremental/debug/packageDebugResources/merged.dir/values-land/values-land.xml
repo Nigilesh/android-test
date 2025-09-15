@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_title_font_size">25sp</dimen>
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+    <dimen name="cartoon_pack_font_size">15sp</dimen>
+    <dimen name="letter_font">50sp</dimen>
+    <dimen name="letter_font_main">40sp</dimen>
+    <dimen name="word_font_main">45sp</dimen>
+</resources>

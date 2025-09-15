@@ -1,0 +1,25 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"   
+    android:background="@color/white"
+    android:orientation="vertical" >
+
+    <TextView
+        android:id="@+id/sentences"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:textSize="110sp"
+        android:clickable="true"
+        android:textColor="@color/black"
+        android:fontFamily="@font/comic_sans_ms_bold"
+        android:focusable="true" />
+
+</LinearLayout>
+         
+        
+
+      
+    
+
+

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical" 
+    android:background="#0099ff">
+
+
+    <ListView
+        android:id="@+id/listView1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" 
+        android:fadingEdge="none"
+        android:layout_marginTop="7dp"
+         android:layout_marginLeft="7dp"
+        android:layout_marginRight="7dp"
+        android:layout_above="@+id/homecontainer"
+        android:divider="@null"
+        android:scrollbars="none">
+    </ListView>
+    <LinearLayout 
+         android:id="@+id/homecontainer"
+         android:layout_width="match_parent"
+         android:layout_height="50dp"
+         android:gravity="center"
+         android:layout_alignParentBottom="true"
+         android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/home_btn"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:clickable="true"
+
+            android:contentDescription="@string/btn_home"
+            android:focusable="true"
+            android:src="@drawable/home_btn" />
+     </LinearLayout>
+
+</RelativeLayout>

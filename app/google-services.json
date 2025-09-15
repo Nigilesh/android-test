@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "116375568126",
+    "firebase_url": "https://intense-idea-842.firebaseio.com",
+    "project_id": "intense-idea-842",
+    "storage_bucket": "intense-idea-842.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:116375568126:android:5dacaa9995863e1f",
+        "android_client_info": {
+          "package_name": "com.coderays.abcdforkids"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "116375568126-o4avfogplnuj2hpj38pgia4rn0qk8let.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.coderays.abcdforkids",
+            "certificate_hash": "59bfdf0e6cdec62c75ada8b0890ca50056262299"
+          }
+        },
+        {
+          "client_id": "116375568126-10e879bglfsmj4ohqvoebjaglhu9b12s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkicy0WRtyPHWpYg5GfPTK5bD3EKTGajU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "116375568126-10e879bglfsmj4ohqvoebjaglhu9b12s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      },
+      "admob_app_id": "ca-app-pub-7163013326607991~9822193069"
+    }
+  ],
+  "configuration_version": "1"
+}

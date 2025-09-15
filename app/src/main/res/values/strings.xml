@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">ABCD for Kids</string>
+    <string name="action_settings">Settings</string>
+    <string name="hello_world">Hello world!</string>
+
+    <string name="abc_title">ABCD</string>
+    <string name="cartoon_pack">for Kids</string>
+
+    <string name="abc_title_cartoon_pack">ABCD for Kids</string>
+
+
+    <string name="abig">A</string>
+    <string name="asmall">a</string>
+
+    <string name="bbig">B</string>
+    <string name="bsmall">b</string>
+
+    <string name="cbig">C </string>
+    <string name="csmall">c </string>
+
+    <string name="dbig">D </string>
+    <string name="dsmall">d</string>
+
+    <string name="ebig">E</string>
+    <string name="esmall">e </string>
+
+    <string name="fbig">F </string>
+    <string name="fsmall"> f</string>
+
+    <string name="gbig"> G</string>
+    <string name="gsmall"> g</string>
+
+    <string name="hbig">H </string>
+    <string name="hsmall"> h</string>
+
+    <string name="ibig"> I</string>
+    <string name="ismall"> i</string>
+
+    <string name="jbig">J </string>
+    <string name="jsmall"> j</string>
+
+    <string name="kbig"> K</string>
+    <string name="ksmall">k </string>
+
+    <string name="lbig"> L</string>
+    <string name="lsmall"> l</string>
+
+    <string name="mbig">M </string>
+    <string name="msmall"> m</string>
+
+    <string name="nbig">N</string>
+    <string name="nsmall">n </string>
+
+    <string name="obig">O</string>
+    <string name="osmall">o</string>
+
+    <string name="pbig">P</string>
+    <string name="psmall"> p</string>
+
+    <string name="qbig">Q </string>
+    <string name="qsmall">q</string>
+
+    <string name="rbig">R </string>
+    <string name="rsmall"> r</string>
+
+    <string name="sbig">S </string>
+    <string name="ssmall">s</string>
+
+    <string name="tbig">T </string>
+    <string name="tsmall">t </string>
+
+    <string name="ubig"> U</string>
+    <string name="usmall"> u</string>
+
+    <string name="vbig">V </string>
+    <string name="vsmall"> v</string>
+
+    <string name="wbig">W</string>
+    <string name="wsmall">w</string>
+
+    <string name="xbig">X </string>
+    <string name="xsmall"> x</string>
+
+    <string name="ybig">Y</string>
+    <string name="ysmall"> y</string>
+
+    <string name="zbig"> Z</string>
+    <string name="zsmall"> z</string>
+
+    <string name="options">Options</string>
+
+    <string name="APP_BAR_SHARE">Share</string>
+    <string name="APP_BAR_MORE">More Apps</string>
+    <string name="APP_BAR_FBACK">Feedback</string>
+    <string name="APP_BAR_RATE">Rate Us</string>
+    <string name="APP_BAR_EXIT">Exit</string>
+    <string name="APP_BAR_SETTINGS">Settings</string>
+    <!--
+        <string name="app_promo_url">ABCD For Kids - Cartoon Pack - Free Android app. Download link - https://play.google.com/store/apps/details?id=com.coderays.abcdforkids</string>
+    -->
+
+    <string name="app_promo_url">ABCD For Kids - Cartoon Pack - Free Android app. Download link - https://play.google.com/store/apps/details?id=com.coderays.abcdforkids</string>
+    <string name="hindi_app_url">market://details?id=com.coderays.hindiforkids</string>
+
+
+    <string name="buy_pro_activity_desc">ABCD for kids is not just an application but it is also an excellent teaching tool for teaching basic English to the kids with correct pronunciation. This application favors the parents to teach the kids in a very playful way as well. \n \nABCD for kids app is survived by the Ads placed within the app. You can use this application without Ads by contributing minimal amount and enable your kids to enjoy learning to full potential. \n \nYour contribution is an encouragement &amp; support for us to completely go through the journey of researching, innovating, building and presenting this teaching app to serve you better.</string>
+    <string name="buy_pro_activity_title">ABCD for kids</string>
+    <string name="settings_hindi_abcd">Hindi for Kids (Varnamala) - No Ads &amp; Fully FREE</string>
+    <string name="settings_rate_us">Rate Us</string>
+    <string name="buy_pro">Buy Pro</string>
+    <string name="settings_feedback">Feedback</string>
+    <string name="settings_share">Share with your friends and family</string>
+    <string name="settings_fb">Follow us on Facebook</string>
+    <string name="settings_more_apps">More Apps</string>
+
+    <string name="app_terms">Privacy Policy &amp; Terms of use</string>
+    <string name="terms_positive_en">AGREE &amp; CONTINUE</string>
+    <string name="terms_neutral_en">PRIVACY POLICY</string>
+    <string name="terms_dialog_desc_en">Thanks for downloading!\n\nWe have updated our Privacy Policy &amp; Terms of use to provide you more transparency.\n\nPlease read &amp; agree to continue using this app.</string>
+
+    <string name="select_amount">Please select amount to donate.</string>
+    <string name="try_again">Please try again</string>
+    <string name="thanks_title_desc">Giving is not just about making a donation. It is about making a difference.</string>
+    <string name="thanks_title">Thanks for helping us!</string>
+    <string name="price_one">$ 2</string>
+    <string name="price_two">$ 5</string>
+    <string name="price_three">$ 10</string>
+    <string name="donation_btn_txt">Donate now</string>
+    <string name="donation_desc">Support us to create quality content for your kids. It will be free updates for you.</string>
+    <string name="donation">Donation</string>
+    <string name="support">Support Us</string>
+
+    <string name="channelid">com.coderays.abcdforkids</string>
+    <string name="btn_home">Home Button</string>
+    <string name="game_icon">Game Image</string>
+    <string name="cat_img">Category Image</string>
+    <string name="lock_image">Section is Locked</string>
+    <string name="gotops">"Update App in Play Store "</string>
+    <string name="close_btn">Close Button</string>
+    <string name="graphics">Graphics</string>
+    <string name="right">Right Button</string>
+    <string name="soundbtn">Sound On/Off</string>
+    <string name="slideshow">Slide All Image</string>
+    <string name="left">Left Button</string>
+    <string name="buy_pro_point_one">Buy Pro Point One</string>
+    <string name="buy_pro_point_two">Buy Pro Point Two</string>
+    <string name="buy_pro_point_three">Buy Pro Point Three</string>
+
+    <string name="alarm_permission_title_en">Alarm &amp; Reminders</string>
+    <string name="alarm_permission_desc_en">If you want notification please enable alarm and reminders in settings.</string>
+    <string name="alarm_permission_enable_btn_en">Enable</string>
+    <string name="alarm_permission_cancel_btn_en">Cancel</string>
+
+
+</resources>

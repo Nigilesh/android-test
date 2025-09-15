@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_title_font_size">35sp</dimen>
+    <dimen name="cartoon_pack_font_size">25sp</dimen>
+    <dimen name="letter_font">80sp</dimen>
+    <dimen name="letter_font_main">80sp</dimen>
+    <dimen name="word_font_main">70sp</dimen>
+</resources>
